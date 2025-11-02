@@ -15,18 +15,11 @@
     <header data-fls-header class="header">
         <div class="header__container container__header">
             <div class="header__body">
-                <div class="header__logo header__link-logo">AKORA</div>
-                <div class="header__menu menu">
-                    <button type="button" data-fls-menu class="menu__icon icon-menu button button--fw"><span></span></button>
-                    <nav class="menu__body">
-                        <ul class="menu__list">
-                            <li class="menu__item"><a href="#uslugi" class="menu__link">Usługi</a></li>
-                            <li class="menu__item"><a href="#dlaczego-my" class="menu__link">Dlaczego my</a></li>
-                            <li class="menu__item"><a href="#opinie" class="menu__link">Opinie</a></li>
-                            <li><a href="#" class="btn btn-secondary">Zobacz usługi</a></li>
-                        </ul>
-                    </nav>
-                </div>
+                <a class="logo" href="/">
+                    <div class="header__logo header__link-logo"><img src="{% static 'assets/img/logo.png' %}" alt="logo"></div>
+                    <span class="header__logo-title">Ludzie, na których możesz polegać</span>
+                </a>
+
             </div>
         </div>
     </header>
@@ -41,9 +34,7 @@
                     <div class="head__text hero__text">
                         <p>Zapewniamy sprawdzone zespoły do zadań magazynowych, pakowniczych i operacyjnych. Elastycznie, legalnie i bez przestojów.</p>
                     </div>
-                    <div class="hero__actions">
-                        <a href="#" class="btn btn-primary">Zamów wycenę</a>
-                    </div>
+
                 </div>
                 <div class="hero__content-right">
                     <div class="hero__image">
@@ -185,13 +176,14 @@
         <section id="kontakt" class="section cta-section">
             <div class="kontact__container contact container__kontakt">
                 <div class="contact-text">
-                    <h2>Porozmawiajmy o Twoich potrzebach</h2>
-                    <p>Opisz krótko procesy, które chcesz odciążyć. Wrócimy z dopasowaną wyceną.</p>
+                    <h2>Kontakt</h2>
+                    <p>AKORA SP. Z O. O</p>
                     <ul class="trust small list-trust">
-                        <li>Polska i UE</li>
-                        <li>Całodobowe zmiany</li>
-                        <li>Legalne zatrudnienie</li>
+                        <li>NIP 677 241 08 24</li>
+                        <li>Wojciecha Górskiego 4, 00-033 Warszawa</li>
+                        <li>Mail: biuro@akorasp.com</li>
                     </ul>
+                    <div class="kontakt-logo"><img src="{% static 'assets/img/sova.jpg' %}" alt="kontakt-logo"></div>
                 </div>
                 <form class="form">
                     <label>Imię i nazwisko

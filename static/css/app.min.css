@@ -25,12 +25,16 @@ h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}
 .header__container{pointer-events:auto}
 .header__body{align-items:center;display:flex;justify-content:space-between;padding-block:1.3125rem}
 .header__logo,.header__link-logo{color:#000;font-size:2.375rem;font-weight:700}
+.header__logo{width:196px;}
+.header__logo img{width:100%; object-fit:cover;}
 .menu__list{align-items:center;color:#000;display:flex;gap:1.875rem;justify-content:center;flex-wrap:wrap}
 .menu__link{font-size:1.125rem;font-weight:500;line-height:100%;padding:.625rem}
 .icon-menu{display:none}
 .button{display:inline-flex;padding:0}
 .button--fw{width:100%}
 
+.logo{display:flex;justify-content:space-between;align-items:center;}
+.header__logo-title{color:#a01b1b;font-size:20px;}
 /* BUTTONS */
 .btn{border-radius:.625rem;color:#fff;cursor:pointer;padding:1.25rem 1.875rem}
 .btn-primary,.btn-secondary{background:#a01b1b}
@@ -90,11 +94,15 @@ h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}
 /* KONTAKT */
 .contact{display:flex;flex-wrap:wrap;gap:2rem}
 .contact-text{flex:1;min-width:250px}
+.contact-text h2{margin-bottom:1rem;}
 .form{flex:1;min-width:250px;display:flex;flex-direction:column;gap:1rem}
 .form label{display:flex;flex-direction:column;font-weight:500}
 .form input,.form textarea{padding:.75rem;border:1px solid #ccc;border-radius:.625rem;font-size:1rem}
-.trust{display:flex;gap:1rem;padding-top:1rem;flex-wrap:wrap}
+.trust{display:flex;flex-direction:column;gap:1rem;padding-top:1rem;flex-wrap:wrap}
 .trust li{font-size:.875rem;font-weight:500}
+/* Kontakt-logo*/
+.kontakt-logo{width:96px;margin-top:1rem;}
+.kontakt-logo img{width:100%;object-fit:cover;}
 
 /* FOOTER */
 .footer{background:#222;color:#fff;padding:2rem 0;text-align:center}
@@ -122,5 +130,8 @@ h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}
   .grid.reasons{flex-direction:column;gap:1.5rem}
   .contact{flex-direction:column}
   .form,input,textarea{width:100%}
+  .kontakt-logo{margin:1rem auto 0;}
 }
-@media (max-width:20em){.head__title--big{font-size:1.5rem}}
+@media (max-width:20em){.head__title--big{font-size:1.5rem}
+
+}
