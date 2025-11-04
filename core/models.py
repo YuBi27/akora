@@ -1,12 +1,15 @@
 from django.db import models
+from django.utils.translation import gettext_lazy as _
 
 class Hero(models.Model):
-    headline = models.CharField(max_length=400)
-    subtext = models.TextField(blank=True)
+    headline = models.TextField(_('Headline'), blank=True, null=True)
+    subtext = models.TextField(_('Subtext'), blank=True, null=True)
+    image = models.ImageField(_('Image'), upload_to="images/hero", blank=True)
+    image_600 = models.ImageField(_('Image'), upload_to="images/hero", blank=True)
 
     class Meta:
-        verbose_name = 'Hero'
-        verbose_name_plural = 'Hero'
+        verbose_name = _('Hero')
+        verbose_name_plural = _('Hero')
 
     def __str__(self):
         return self.headline[:50]

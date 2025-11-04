@@ -17,9 +17,8 @@
             <div class="header__body">
                 <a class="logo" href="/">
                     <div class="header__logo header__link-logo"><img src="{% static 'assets/img/logo.png' %}" alt="logo"></div>
-                    <span class="header__logo-title">Ludzie, na których możesz polegać</span>
                 </a>
-
+                <span class="header__logo-title">Ludzie, na których możesz polegać</span>
             </div>
         </div>
     </header>
@@ -30,17 +29,17 @@
         <section data-fls-parallax-parent class="page__hero hero section">
             <div class="hero__container container__hero">
                 <div class="hero__content-left">
-                    <h1 class="head__title head__title--big">Leasing pracowników i outsourcing dla logistyki, produkcji i e‑commerce</h1>
+                    <h1 class="head__title head__title--big">{{ hero.headline }}</h1>
                     <div class="head__text hero__text">
-                        <p>Zapewniamy sprawdzone zespoły do zadań magazynowych, pakowniczych i operacyjnych. Elastycznie, legalnie i bez przestojów.</p>
+                        <p>{{ hero.subtext }}</p>
                     </div>
 
                 </div>
                 <div class="hero__content-right">
                     <div class="hero__image">
                         <picture>
-                            <source media="(max-width: 600px)" srcset="{% static 'assets/img/hero_logo-600.webp' %}" type="image/webp">
-                            <img alt="" class="hero__image-picture" src="{% static 'assets/img/hero_logo.webp' %}">
+                            <source media="(max-width: 600px)" srcset="{{ hero.image_600.url }}" type="image/webp">
+                            <img alt="" class="hero__image-picture" src="{{ hero.image.url }}">
                         </picture>
                         <div data-fls-parallax class="hero__image-deco decor-item-1">
                             <picture><img alt="Image" src="{% static 'assets/img/image_obj_1.webp' %}"></picture>
@@ -78,17 +77,17 @@
 
             <div class="hero__facts">
                 <div class="hero__facts-item item-fact">
-                    <div class="item-fact__title">200+</div>
+                    <div class="item-fact__title">24/7</div>
                     <div class="item-fact__description">
-                        <div class="item-fact__image"><picture><img alt="Image" src="{% static 'assets/img/project-plan.webp' %}"></picture></div>
-                        <div class="item-fact__label">zakończonych projektów</div>
+                        <div class="item-fact__image"><picture><img alt="Image" src="{% static 'assets/img/time_new.webp' %}"></picture></div>
+                        <div class="item-fact__label">całodobowe wsparcie</div>
                     </div>
                 </div>
                 <div class="hero__facts-item item-fact">
-                    <div class="item-fact__title">95%</div>
+                    <div class="item-fact__title">100%</div>
                     <div class="item-fact__description">
-                        <div class="item-fact__image"><picture><img alt="Image" src="{% static 'assets/img/rating.webp' %}"></picture></div>
-                        <div class="item-fact__label">zadowolonych klientów</div>
+                        <div class="item-fact__image"><picture><img alt="Image" src="{% static 'assets/img/maps.webp' %}"></picture></div>
+                        <div class="item-fact__label">Warszawa i okolice</div>
                     </div>
                 </div>
                 <div class="hero__facts-item item-fact">
@@ -104,42 +103,48 @@
         <!-- USŁUGI -->
         <section id="uslugi" class="section">
             <div class="uslugi__container container__uslugi">
-                <h2>Co robimy</h2>
+                <h2 class="subtitle">Co robimy</h2>
                 <p class="section-lead">Leasing pracowniczy, outsourcing procesów oraz kompleksowa obsługa magazynów i pakowania.</p>
                 <div class="grid services">
                     <article class="card">
-                        <h3>Leasing pracowniczy</h3>
-                        <p>Zapewniamy brygady do pracy zmianowej — legalnie zatrudnione, zweryfikowane i gotowe do działania.</p>
-                        <ul class="list">
+                        <div>
+                            <h3 class="card-title">Leasing pracowniczy</h3>
+                            <p class="card-description">Zapewniamy brygady do pracy zmianowej — legalnie zatrudnione, zweryfikowane i gotowe do działania.</p>
+                        </div>
+                        <ul class="card-list">
                             <li>Elastyczne grafiki</li>
                             <li>Szybkie skalowanie zespołu</li>
                             <li>Pełna obsługa formalna</li>
                         </ul>
                     </article>
                     <article class="card">
-                        <h3>Outsourcing procesów</h3>
-                        <p>Przejmujemy odpowiedzialność za wynik: kompletacja, inwentaryzacje, kontrola jakości, etykietowanie.</p>
-                        <ul class="list">
+                        <div>
+                            <h3 class="card-title">Outsourcing procesów</h3>
+                            <p class="card-description">Przejmujemy odpowiedzialność za wynik: kompletacja, inwentaryzacje, kontrola jakości, etykietowanie.</p>
+                        </div>
+                        <ul class="card-list">
                             <li>Umowa na efekt</li>
                             <li>Stały koordynator</li>
-                            <li>Raporty i KPI</li>
                         </ul>
                     </article>
                     <article class="card">
-                        <h3>Usługi pakownicze</h3>
-                        <p>Co‑packing, zestawy promocyjne, foliowanie, pakowanie jednostkowe i zbiorcze — także sezonowo.</p>
-                        <ul class="list">
+                        <div>
+                           <h3 class="card-title">Usługi pakownicze</h3>
+                            <p class="card-description">Co‑packing, zestawy promocyjne, foliowanie, pakowanie jednostkowe i zbiorcze — także sezonowo.</p>
+                        </div>
+                        <ul class="card-list">
                             <li>Linie manualne i półautomaty</li>
                             <li>Kontrola jakości</li>
                             <li>Szybkie terminy</li>
                         </ul>
                     </article>
                     <article class="card">
-                        <h3>Obsługa magazynów</h3>
-                        <p>Kompletna obsługa operacyjna: przyjęcia, odkładanie, kompletacja, wysyłki i zwroty.</p>
-                        <ul class="list">
+                        <div>
+                            <h3 class="card-title">Obsługa magazynów</h3>
+                            <p class="card-description">Kompletna obsługa operacyjna: przyjęcia, odkładanie, kompletacja, wysyłki i zwroty.</p>
+                        </div>
+                        <ul class="card-list">
                             <li>Operatorzy wózków</li>
-                            <li>WMS i szkolenia</li>
                             <li>Bezpieczeństwo i BHP</li>
                         </ul>
                     </article>
@@ -150,7 +155,7 @@
         <!-- DLACZEGO MY -->
         <section id="dlaczego-my" class="section muted">
             <div class="dlaczego__container container__dlaczego">
-                <h2>Dlaczego AKORA</h2>
+                <h2 class="subtitle">Dlaczego AKORA</h2>
                 <div class="grid reasons">
                     <div class="reason"><span class="kpi">72h</span><p>od zgłoszenia do startu zespołu</p></div>
                     <div class="reason"><span class="kpi">95%</span><p>pozytywnych ocen klientów</p></div>
@@ -163,7 +168,7 @@
         <!-- OPINIE -->
         <section id="opinie" class="section">
             <div class="opinie__container container__opinie">
-                <h2>Opinie klientów</h2>
+                <h2 class="subtitle">Opinie klientów</h2>
                 <div class="grid testimonials">
                     <blockquote class="quote"><p>„Elastycznie dopasowali liczbę ludzi do sezonu i ogarnęli pakowanie na czas.”</p><footer>— Marta, e‑commerce</footer></blockquote>
                     <blockquote class="quote"><p>„Zero przestojów, dobra komunikacja i świetny koordynator na hali.”</p><footer>— Tomasz, logistyka</footer></blockquote>
@@ -171,39 +176,52 @@
                 </div>
             </div>
         </section>
+        <section class="section">
+            <div class="napisz__container">
+                <h2 class="subtitle subtitle-napisz">Napisz do nas</h2>
+                <div id="napisz" class="napisz__content">
+                    {% if messages %}
+                      {% for message in messages %}
+                        <div class="flash-message {{ message.tags }}">Twoja wiadomość została wysłana pomyślnie!</div>
+                      {% endfor %}
+                    {% else %}
+                        <div class="napisz__subtitle-decor">
+                            <img src="{% static 'assets/img/envelope.jpg' %}" alt="">
+                        </div>
+                    {% endif %}
 
-        <!-- KONTAKT -->
-        <section id="kontakt" class="section cta-section">
-            <div class="kontact__container contact container__kontakt">
-                <div class="contact-text">
-                    <h2>Kontakt</h2>
-                    <p>AKORA SP. Z O. O</p>
-                    <ul class="trust small list-trust">
-                        <li>NIP 677 241 08 24</li>
-                        <li>Wojciecha Górskiego 4, 00-033 Warszawa</li>
-                        <li>Mail: biuro@akorasp.com</li>
-                    </ul>
-                    <div class="kontakt-logo"><img src="{% static 'assets/img/sova.jpg' %}" alt="kontakt-logo"></div>
+                    <div class="napisz__contact {% if messages %}d-none{% endif %}">
+                    <form class="form" method="post">
+                        {% csrf_token %}
+                        {{ form.as_p }}
+                        <button class="btn btn-primary" type="submit">Wyślij</button>
+                    </form>
+                    </div>
                 </div>
-                <form class="form">
-                    <label>Imię i nazwisko
-                        <input required type="text" placeholder="Jan Kowalski" />
-                    </label>
-                    <label>Adres e‑mail
-                        <input required type="email" placeholder="jan.kowalski@firma.pl" />
-                    </label>
-                    <label>Wiadomość
-                        <textarea rows="4" placeholder="Potrzebujemy wsparcia w kompletacji i pakowaniu..."></textarea>
-                    </label>
-                    <button class="btn btn-primary" type="submit">Wyślij</button>
-                </form>
             </div>
         </section>
     </main>
 
     <!-- FOOTER -->
     <footer data-fls-footer class="footer">
-        <div class="footer__container container__footer"></div>
+        <div class="footer__container container__footer">
+            <div class="contact-text">
+                <h2>Kontakt:</h2>
+                <div class="contact__content">
+                    <div class="contact__image">
+                        <img src="{% static 'assets/img/sova.png' %}" alt="">
+                    </div>
+                    <div class="contact-info">
+                        <p>AKORA SP. Z O. O</p>
+                        <ul class="trust small list-trust">
+                            <li>NIP 677 241 08 24</li>
+                            <li>Wojciecha Górskiego 4, 00-033 Warszawa</li>
+                            <li>Email: <a href="mailto:biuro@akorasp.com">biuro@akorasp.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
     </footer>
 </div>
 </body>

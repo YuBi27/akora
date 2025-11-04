@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      padding: 30px;
+    }
+    .container {
+      background: white;
+      border-radius: 10px;
+      padding: 25px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #a01b1b;
+      margin-bottom: 20px;
+    }
+    .info {
+      border-top: 1px solid #eee;
+      padding-top: 15px;
+    }
+    .info p {
+      margin: 8px 0;
+    }
+    .footer {
+      margin-top: 25px;
+      font-size: 13px;
+      color: #777;
+      text-align: center;
+    }
+    .logo {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .logo img {
+      max-width: 120px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="cid:logo.png" alt="Logo" style="max-width: 120px;">
+    </div>
+    <h2>New message from the site</h2>
+    <div class="info">
+      <p><b>Name:</b> {{ name }}</p>
+      <p><b>Email:</b> {{ email }}</p>
+      <p><b>Message:</b></p>
+      <p>{{ message|linebreaksbr }}</p>
+    </div>
+    <div class="footer">
+      <p>Send from contact form.</p>
+    </div>
+  </div>
+</body>
+</html>

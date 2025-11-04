@@ -3,7 +3,7 @@ from .models import Hero, Service, Testimonial, SiteSettings
 
 @admin.register(Hero)
 class HeroAdmin(admin.ModelAdmin):
-    list_display = ('headline',)
+    list_display = ('headline', 'subtext', 'image')
 
 @admin.register(Service)
 class ServiceAdmin(admin.ModelAdmin):
